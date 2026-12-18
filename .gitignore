@@ -1,0 +1,16 @@
+# Compiled objects and executables
+*.o
+*.obj
+*.exe
+*.out
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
